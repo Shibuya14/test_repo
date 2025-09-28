@@ -1,0 +1,76 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.chartCard {
+  padding: 1.75rem;
+}
+
+.chartCard h3,
+.formCard h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.formCard {
+  padding: 1.75rem;
+}
+
+.formHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.formHeader p {
+  margin: 0;
+}
+
+.points {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.pointRow {
+  display: grid;
+  gap: 1rem;
+}
+
+.pointRow > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.input,
+.textarea {
+  border-radius: 0.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.92);
+  color: #0f172a;
+}
+
+.textarea {
+  resize: vertical;
+}
+
+@media (min-width: 1080px) {
+  .wrapper {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+}
